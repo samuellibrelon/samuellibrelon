@@ -20,6 +20,7 @@ Hoje trabalho com dados e automação no Escritório de Projetos (PMO), depois d
 ## Featured projects
 
 - [**raizes-do-nordeste-backend**](https://github.com/samuellibrelon/raizes-do-nordeste-backend): REST API for a fictional restaurant chain, with multichannel orders, per-store inventory and simulated payments. Built with Python, FastAPI and PostgreSQL.
+- [**mesajusta**](https://github.com/samuellibrelon/mesajusta): web app for splitting restaurant bills, with real-time rooms and AI-assisted receipt reading. Built with Next.js, TypeScript and Supabase. [Live demo](https://mesajusta.com.br/demo)
 - [**baozi-store-api-rest**](https://github.com/samuellibrelon/baozi-store-api-rest): store REST API built with Java, Spring Boot, Spring Data JPA and H2.
 - [**montesul-site**](https://github.com/samuellibrelon/montesul-site): accessible website for MONTESUL, an association of recyclable material collectors.
 
