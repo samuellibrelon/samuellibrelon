@@ -1,56 +1,44 @@
 # Samuel Librelon
 
-## Education 📚
-### IFNMG - Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais
-Bachelor's Degree in Computer Science | Bacharel em Ciência da Computação
+**Data Analytics & Analytics Engineering @ Novo Nordisk**
 
-Apr 2023 - Dec 2027
+[![Portfolio](https://img.shields.io/badge/Portfolio-1A3FD4?style=for-the-badge&logo=githubpages&logoColor=white)](https://samuellibrelon.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuellibrelon/)
 
-## About me 🙋🏽‍♂️
+## About me
+
 #### [en]
-Hello! I'm Samuel, a technology enthusiast and software developer. I initially studied 7 semesters of Administration at UFMG but decided to follow my passion for Computer Science.
+I turn enterprise data into automation and better decisions. One of my projects cut a daily export process from about 900 manual steps to 7, and from 68 minutes to 2. It placed 2nd among 25 participants in Novo Nordisk's Kaizen Journey.
 
-Currently, I'm pursuing a degree in Computer Science, where I have the opportunity to explore my interests in programming, algorithms, and problem-solving. I'm always seeking to learn new technologies and enhance my skills to become a versatile and efficient developer.
-
-I have a strong foundation in administration, which has provided me with a comprehensive understanding of business and corporate strategies. This unique combination of knowledge in both Administration and Computer Science allows me to approach projects with a distinct perspective focused on innovative and effective technological solutions.
-
-I'm actively seeking challenging opportunities in the field of software development, where I can apply my knowledge and contribute to meaningful projects. If you're looking for a motivated professional who is passionate about technology and possesses solid technical skills, I'm available to collaborate on interesting projects
+I now work with data and automation in the Project Management Office (PMO), after working in Supply Chain. My interests include analytics engineering, applied AI and computational modeling.
 
 #### [pt]
-Olá! Sou Samuel, um entusiasta da tecnologia e desenvolvimento de software. Inicialmente, cursei 7 períodos de Administração na UFMG, mas minha paixão pela ciência da computação falou mais alto e decidi direcionar minha carreira nessa área promissora.
+Transformo dados corporativos em automação e decisões melhores. Um dos meus projetos reduziu um processo diário de exportação de cerca de 900 etapas manuais para 7, e de 68 minutos para 2. Ele ficou em 2º lugar entre 25 participantes na Jornada Kaizen da Novo Nordisk.
 
-Atualmente, sou estudante de Ciência da Computação, onde tenho a oportunidade de explorar meu interesse por programação, algoritmos e solução de problemas. Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades para me tornar um desenvolvedor versátil e eficiente.
+Hoje trabalho com dados e automação no Escritório de Projetos (PMO), depois de atuar em Supply Chain. Tenho interesse em analytics engineering, IA aplicada e modelagem computacional.
 
-Tenho uma sólida base em administração, que me proporcionou uma visão abrangente de negócios e estratégias empresariais. Essa combinação de conhecimentos em Administração e Ciência da Computação me permite abordar projetos com uma perspectiva única, focada em soluções tecnológicas inovadoras e eficazes.
+## Featured projects
 
-Estou em busca de oportunidades desafiadoras na área de desenvolvimento de software, onde posso aplicar meus conhecimentos e contribuir para projetos significativos. Se você está em busca de um profissional motivado, apaixonado por tecnologia e com habilidades técnicas sólidas, estou disponível para colaborar em projetos interessantes.
+- [**raizes-do-nordeste-backend**](https://github.com/samuellibrelon/raizes-do-nordeste-backend): REST API for a fictional restaurant chain, with multichannel orders, per-store inventory and simulated payments. Built with Python, FastAPI and PostgreSQL.
+- [**baozi-store-api-rest**](https://github.com/samuellibrelon/baozi-store-api-rest): store REST API built with Java, Spring Boot, Spring Data JPA and H2.
+- [**montesul-site**](https://github.com/samuellibrelon/montesul-site): accessible website for MONTESUL, an association of recyclable material collectors.
 
-## Skills 🧠
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-[![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=E94D5F)](https://git-scm.com/doc)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=30A3DC)](https://docs.github.com/)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+## Tech stack
 
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
-## GitHub Stats 🎯
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samuellibrelon&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
+## Education
 
-## Most used languages 💻
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=samuellibrelon&layout=compact&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
+**Systems Analysis and Development**, UNINTER, Dec 2024 - Dec 2026
 
-## Tools 🛠️
-
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=css3&logoColor=white)
-![Vscode](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=css3&logoColor=white)
-
-
-## Connect with me 🌎
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuellibrelon/)
+Earlier coursework in Computer Science (IFNMG) and Business Administration (UFMG).
